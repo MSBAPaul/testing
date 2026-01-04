@@ -1,0 +1,399 @@
+{
+  "zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip",
+  "zip_files": [
+    "full.md",
+    "be387549-f0cd-47e9-b3c9-9ad870e5f466_content_list.json",
+    "be387549-f0cd-47e9-b3c9-9ad870e5f466_origin.pdf",
+    "be387549-f0cd-47e9-b3c9-9ad870e5f466_model.json",
+    "layout.json",
+    "images/ce35a9217f1260cbe7cc00bb8c58317679723eeef831a8fc9d0b86717fa42d50.jpg",
+    "images/aadd10cdeae74185067117dc1f96564097093ae31ffd06b56a4a58ac0949c92d.jpg",
+    "images/0c9c0f0c7709797f1e2e04d4487f8aebf5c3acf1cb683955b83fd08076f50285.jpg",
+    "images/b3d096d6829d7fda1d913e0e7e8340c131e15eda955fe15fa4bae2da0faad662.jpg",
+    "images/db3ee6702e6e7b2d2b5a0f9431371263b4683f64128c35c8de9673eaa9ff3834.jpg",
+    "images/39979b2d7113e6157600d29b539fe61a3a337f0afcbab61e30d4cca01ef0801b.jpg",
+    "images/0b7431a204d5223bf4b913e80fa0d64614e0459294d7b127f5c35ec498fac458.jpg",
+    "images/879746591c4c63b9fb6c9cc99c3947e3f8134c6741e5056f0d4d066b9724ae46.jpg",
+    "images/3e7b364e31fab239097eec186319dc77476c2ad0609c019fd8884725af2a7ff0.jpg",
+    "images/fb4bef80eefb73716ecd99c26b4594f17b87b3f7cb4a407ffdedf80403282097.jpg",
+    "images/16c9a488bb57f9cc99a94c27b05a63f634f5a5413ea80b8f60c9d1e11bd05a5f.jpg",
+    "images/8737c39843f04cc613f5ae80b1ddec33a6ebdbfcf60b0ddccab2fd2adc035fe8.jpg",
+    "images/7ba9ada911b6900c056f89282da1c8f8729c0982aa9d8335e8317da372d23966.jpg",
+    "images/33fb3863a20f2b19831577fbe7d68bb842766239a6189237574d960dc7b9b0ac.jpg",
+    "images/1553feee1eb7dabc31c97b89b43c8f0b8141a6ea95f1ca0eac3508f64d792459.jpg",
+    "images/69cc7ab2925d08bf0cc73bb7cdb4d1db8398b0e104cba7d5bfe8d57d414ba096.jpg",
+    "images/489675526b8517ca73b4f8b1a3cc548dd654935b40b6b5c23832c48a0398b8b2.jpg",
+    "images/22e2a0c20b2b5a30e77069d8a51484f750749fed44e2c299f16e677198d43b5d.jpg",
+    "images/dcf74fc6f9881b642b8504b9f1e602db5a5418d72133b36a33a6c27d00e3e297.jpg",
+    "images/23dbe47ef3a842afea7b437670df64698546976ad235a6cf5ffda44b685da6bf.jpg",
+    "images/05a62bb034ea46240e617fb4bac0b86a2f0b1bf8b31b8702d15bfbd1b4dffa45.jpg",
+    "images/d76eea4e3c7685e3122815dc737de2097bf87b0d386419f89e6e98146b583168.jpg",
+    "images/9f88d761e8bbeba8273db300c0288cd521b658c861564d75f7e251f143aeca27.jpg",
+    "images/3c141c674b42a9abd9b9550fbbb2272ddadc0a91e2c37172e0aa7c8b5577a206.jpg",
+    "images/2bb95c067f383877c2fba1c7262efd61f5bbccb6661a9fc72859dfcf3799314a.jpg",
+    "images/c55881f82381c5a205e0ea3c09f6284e7c1ca443c221a1139123e639194098d9.jpg",
+    "images/4dfdd3a84c1ca760feeee0dba0e520ed214d9a5d27de0f9e7694ef88afcfe5af.jpg",
+    "images/b1817b99ce8ab05549e244b7acb3afe90eb753d7e71aef79ff547dc3fd986cc8.jpg",
+    "images/a4e3e9467fd927e256304f07e074634fc7b25cb21bbc94a527fbb9c8b211ff74.jpg",
+    "images/3fa1d9ea2fd945c1c440787d12fc69ef06d4206bbc964fe40401b7972198946c.jpg",
+    "images/ab9485c760be241f2ca1f5e1c1ec13a66e9ecc0abb1168b80dcb4beea045cc07.jpg",
+    "images/c472042f7d3ee18fe017d1ffbe0dd68d696e8ed1886da3e3d58054cc8a79a6c9.jpg",
+    "images/32ee37d2eeb1470114f8fdd234be07667120abf7942210ae036c23c2961e44f5.jpg",
+    "images/ea446f19a272857922940add3339f2b6e51efbea2591b0c27da9bd82733f40ca.jpg",
+    "images/fe958243b7283d7d3bf46e2f48937a79771338d773bf9d31f923decf555e99ef.jpg",
+    "images/7e3bd6cff1db7f155ba844cde68818d4525ea9bb42af26b38244ac1a0a2e6ddd.jpg",
+    "images/2500ff0ee6ef2b531175814d4d4cb28f3bfb02c595ae5d156193c718e567f728.jpg",
+    "images/da97243312f8951edec8c4c06c7d78fb7fe4182f61d88b542c238cb728350866.jpg",
+    "images/086d9e940e9bab58014d0100624ee5d3140ef80671ce5796f776537e1e14682e.jpg",
+    "images/29430a7f211df66ab3efacef5085e566fb8f43a766c605bb173b025c2af78238.jpg",
+    "images/e5fbb051b72be450cd077b2a841218289761534835a8341fc1cc31c32c2c412b.jpg",
+    "images/86e30547322845a80737cd965abc71d347e46af97f80c939f9ac811414c4d0e3.jpg",
+    "images/43dca059263a3c74a4bd72230273133c7989a9968a7ca2490c86bb2c57f1de76.jpg",
+    "images/1e28aba69132d1bddb332c05e364ead5bfa0d658ed7446ed5d953f307456a754.jpg",
+    "images/0eaacac3cfdd8e59d7d04da892795890fcb2c4c4194c7df24df7aff140aa983c.jpg",
+    "images/451eb1941d808f4d8e60bcb2805436832717c2f68851dd2af82c4f54fd50eaa8.jpg",
+    "images/7c719bd29486e63be7999d105e0a1e094d61e74441a056b39456c2c6f8baf90b.jpg",
+    "images/74d93fa4fa2d7317686a7ccc74abe6e0b1e89690c44c5bd459bebbc43a2d85fb.jpg",
+    "images/9accadecf0063ac7ad86845652bd7f6b12124db8da618f57a1a492db7b5a99cd.jpg",
+    "images/98d0f3905353a7c084617d49a091db652e26bf9a7f8d69eabb4692162b6daa72.jpg",
+    "images/4e8419a1270eb0c381bc445c13d0d3800f1a04c5dbff7a878b6d6ee257a157f7.jpg",
+    "images/cfbb9d2bc345e049c04f32961a9d1823607edf558ab400dacf87cb69090c71f4.jpg",
+    "images/90a947c49d33571484aa0f563356c57d7673c08e09e3cf1d043af7c1ef1a2bc1.jpg",
+    "images/fa07f75b904a2af0d3298b7c2159e78a7933220e26ea5a1309aea12bb4251493.jpg",
+    "images/e40c7fe2e03536b3c4d351894683a6d48f2c28b35c8b6da4cf54cc0e8f02f45b.jpg",
+    "images/5b0b9159aa01dbbe1495efd891fb6bbb4f7729e14b4f9ca5a4f7358dc1ed6f74.jpg",
+    "images/37e0d63a6ed8f6138738fbda85eb3f099e2b56611915952209119023208f9dc9.jpg",
+    "images/fa6ba1b629451092c6c3a76bc2e297a602392812d6faf30de315cc323b807b2e.jpg",
+    "images/8b2cd175f7ceb9bfcb8bebc82e7867ce04f02bae9754a76a792d1f5be303c0e8.jpg",
+    "images/2e9b277a9426714927a084ed1b3ad428263855b9ab482ff30bd9e1fc803ee50b.jpg",
+    "images/3e062a62514be8c0afcaff9d514fa606ce6e3fdbf62f0300ae34e3477a25631b.jpg",
+    "images/8f0104186b70bafdda37c7bbf55a90486a12a337ac0254844fe99416b66767af.jpg",
+    "images/8a1a17dbc0f0149f17060ab06ad93bbb70f1435711c73f379d3e7b122acacba2.jpg",
+    "images/17161117cf82c68b6d60dc3c3948773b964d0675c0d00cbb230fb587fcd8891d.jpg",
+    "images/1c38dcfddbbce853e6b44bd70109890a579aa2fbcf943264929d30a45cee7455.jpg",
+    "images/1a0ea709b0926b75a0fa652b6c5e1bb735ea790ef22fa852ce6a2b99c85091d9.jpg",
+    "images/d83cc84782d7d8f427eda2894ef38bd90181ba58e7d15ee0276985ea0937fe85.jpg",
+    "images/42ad586a7ec3db5ac8b0046056b30bc2473fbff97ea44af789d4720c780a97cf.jpg",
+    "images/b4a387c07f42edf22deec78a5205a1dc16137f9db83b168d31c4a1c5479bf88b.jpg",
+    "images/9d08d7f862b5a923f6d60ef61cdc066ab63894e5b33d599daf48f3e4c3cb76ee.jpg",
+    "images/5ed95c7475bea99ef97a8dc2266bfde4ffde7e9e53a589fd4c133baef8258bc3.jpg",
+    "images/b3684a7b8d58026f8c42e87f0962f8bf3c694fc30e22a903f3680dcfe916efce.jpg",
+    "images/7670f8d6b38837627a0912abce3cb50e64607e5a4357703e0cb7a48ac01745d3.jpg",
+    "images/79ac46d87cb41a4e825ada3a473c9a25ccc42b54af728481eee7569139d9f1bd.jpg",
+    "images/59798c164350d8abac6d5899743af04c1f6a834f3e8f4827125c06c6d6b9b59c.jpg",
+    "images/f170ea0a55e376d577672729886f482c4e86a48313853d710e8cf147addfbd5e.jpg",
+    "images/710fc69704631ce21d73366c68770a53be291b6f6f1e21da9998f446d8c30ee8.jpg"
+  ],
+  "zip_path": "app\\data\\mineru\\10华夏收入混合型证券投资基金2024年年度报告1.zip",
+  "page_canvas_sizes": {
+    "51": [
+      595,
+      841
+    ],
+    "50286": [
+      1267,
+      530
+    ],
+    "663": [
+      1252,
+      286
+    ],
+    "3835": [
+      1231,
+      1570
+    ],
+    "459": [
+      1267,
+      1956
+    ],
+    "47": [
+      595,
+      841
+    ],
+    "1": [
+      596,
+      792
+    ],
+    "80403282098": [
+      1267,
+      1973
+    ],
+    "9": [
+      595,
+      841
+    ],
+    "23967": [
+      1267,
+      233
+    ],
+    "792460": [
+      1264,
+      97
+    ],
+    "97": [
+      1267,
+      936
+    ],
+    "3": [
+      595,
+      841
+    ],
+    "298": [
+      1303,
+      636
+    ],
+    "46": [
+      595,
+      841
+    ],
+    "583169": [
+      1267,
+      455
+    ],
+    "28": [
+      595,
+      841
+    ],
+    "207": [
+      1264,
+      317
+    ],
+    "10": [
+      595,
+      841
+    ],
+    "75": [
+      1267,
+      514
+    ],
+    "8": [
+      595,
+      841
+    ],
+    "6": [
+      595,
+      841
+    ],
+    "729": [
+      1258,
+      747
+    ],
+    "728350867": [
+      1270,
+      364
+    ],
+    "78239": [
+      1267,
+      453
+    ],
+    "4": [
+      595,
+      841
+    ],
+    "77": [
+      1270,
+      536
+    ],
+    "755": [
+      1267,
+      662
+    ],
+    "73": [
+      1267,
+      328
+    ],
+    "5": [
+      595,
+      841
+    ],
+    "2": [
+      595,
+      841
+    ],
+    "4251494": [
+      1272,
+      323
+    ],
+    "7456": [
+      1272,
+      450
+    ],
+    "86": [
+      1267,
+      192
+    ],
+    "7": [
+      595,
+      841
+    ],
+    "11": [
+      595,
+      841
+    ],
+    "12": [
+      595,
+      841
+    ],
+    "13": [
+      595,
+      841
+    ],
+    "14": [
+      595,
+      841
+    ],
+    "15": [
+      595,
+      841
+    ],
+    "16": [
+      595,
+      841
+    ],
+    "17": [
+      595,
+      841
+    ],
+    "18": [
+      595,
+      841
+    ],
+    "19": [
+      595,
+      841
+    ],
+    "20": [
+      595,
+      841
+    ],
+    "21": [
+      595,
+      841
+    ],
+    "22": [
+      595,
+      841
+    ],
+    "23": [
+      595,
+      841
+    ],
+    "24": [
+      595,
+      841
+    ],
+    "25": [
+      595,
+      841
+    ],
+    "26": [
+      595,
+      841
+    ],
+    "27": [
+      595,
+      841
+    ],
+    "29": [
+      595,
+      841
+    ],
+    "30": [
+      595,
+      841
+    ],
+    "31": [
+      595,
+      841
+    ],
+    "32": [
+      595,
+      841
+    ],
+    "33": [
+      595,
+      841
+    ],
+    "34": [
+      595,
+      841
+    ],
+    "35": [
+      595,
+      841
+    ],
+    "36": [
+      595,
+      841
+    ],
+    "37": [
+      595,
+      841
+    ],
+    "38": [
+      595,
+      841
+    ],
+    "39": [
+      595,
+      841
+    ],
+    "40": [
+      595,
+      841
+    ],
+    "41": [
+      595,
+      841
+    ],
+    "42": [
+      595,
+      841
+    ],
+    "43": [
+      595,
+      841
+    ],
+    "44": [
+      595,
+      841
+    ],
+    "45": [
+      595,
+      841
+    ],
+    "48": [
+      595,
+      841
+    ],
+    "49": [
+      595,
+      841
+    ],
+    "50": [
+      595,
+      841
+    ],
+    "52": [
+      595,
+      841
+    ],
+    "53": [
+      595,
+      841
+    ],
+    "54": [
+      595,
+      841
+    ],
+    "55": [
+      595,
+      841
+    ]
+  },
+  "layout_path": "app\\data\\mineru\\10华夏收入混合型证券投资基金2024年年度报告1.layout.json",
+  "layout_file": "layout.json",
+  "selected_json": "be387549-f0cd-47e9-b3c9-9ad870e5f466_content_list.json",
+  "selected_score": 175,
+  "cache_key": "10华夏收入混合型证券投资基金2024年年度报告1"
+}

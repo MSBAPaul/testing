@@ -1,0 +1,2033 @@
+2025-12-15 18:23:01,843 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-15 18:28:09,333 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-15 18:29:08,571 - middleware.logging - INFO - Received GET for
+            http://localhost:5611/api/account/list from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-15 18:29:08,572 - middleware.logging - INFO - GET http://localhost:5611/api/account/list
+            completed in 0.00s
+            with status 404
+2025-12-15 18:29:08,583 - middleware.logging - INFO - Received GET for
+            http://localhost:5611/api/account/list from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-15 18:29:08,584 - middleware.logging - INFO - GET http://localhost:5611/api/account/list
+            completed in 0.00s
+            with status 404
+2025-12-15 18:29:19,119 - middleware.logging - INFO - Received GET for
+            http://localhost:5611/api/account/list from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-15 18:29:19,121 - middleware.logging - INFO - GET http://localhost:5611/api/account/list
+            completed in 0.00s
+            with status 404
+2025-12-15 18:29:19,127 - middleware.logging - INFO - Received GET for
+            http://localhost:5611/api/account/list from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-15 18:29:19,128 - middleware.logging - INFO - GET http://localhost:5611/api/account/list
+            completed in 0.00s
+            with status 404
+2025-12-16 10:54:14,611 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 10:59:56,920 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 10:59:56,924 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 10:59:57,620 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 10:59:57,621 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:00:54,164 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:00:57,528 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:00:57,529 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:01:00,815 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:01:00,816 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:01:01,988 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:01:01,989 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:01:07,756 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:01:07,787 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.03s
+            with status 200
+2025-12-16 11:01:07,857 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:01:07,859 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:01:07,862 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 11:01:09,733 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:01:09,733 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:01:09,737 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:01:09,737 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:01:09,738 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:01:09,738 - services.issues_service - ERROR - Error initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf: 'str' object has no attribute 'isoformat'
+2025-12-16 11:01:09,739 - routers.issues - ERROR - Error occurred while streaming issues: 'str' object has no attribute 'isoformat'
+2025-12-16 11:01:09,739 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.88s
+            with status 200
+2025-12-16 11:02:28,041 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:02:40,005 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:06:28,020 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:06:31,741 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:06:31,744 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:06:31,747 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 11:06:33,075 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:06:33,075 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:06:33,078 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:06:33,078 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:06:33,079 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:06:33,079 - services.mineru_client - INFO - Calling MinerU for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:06:33,561 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.82s
+            with status 200
+2025-12-16 11:06:33,785 - httpx - INFO - HTTP Request: POST https://mineru.net/api/ocr-file "HTTP/1.1 413 Payload Too Large"
+2025-12-16 11:06:33,786 - services.issues_service - ERROR - Error initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf: Client error '413 Payload Too Large' for url 'https://mineru.net/api/ocr-file'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413
+2025-12-16 11:06:33,786 - routers.issues - ERROR - Error occurred while streaming issues: Client error '413 Payload Too Large' for url 'https://mineru.net/api/ocr-file'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413
+2025-12-16 11:06:50,795 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:06:50,797 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:06:58,237 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:06:58,269 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.03s
+            with status 200
+2025-12-16 11:06:58,339 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:06:58,343 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:06:58,343 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:06:58,345 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:06:58,346 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:06:58,347 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:06:58,347 - services.mineru_client - INFO - Calling MinerU for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:06:59,004 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 0.67s
+            with status 200
+2025-12-16 11:06:59,201 - httpx - INFO - HTTP Request: POST https://mineru.net/api/ocr-file "HTTP/1.1 413 Payload Too Large"
+2025-12-16 11:06:59,203 - services.issues_service - ERROR - Error initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf: Client error '413 Payload Too Large' for url 'https://mineru.net/api/ocr-file'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413
+2025-12-16 11:06:59,203 - routers.issues - ERROR - Error occurred while streaming issues: Client error '413 Payload Too Large' for url 'https://mineru.net/api/ocr-file'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413
+2025-12-16 11:08:51,947 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:17:14,174 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:18:22,129 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:18:22,131 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:18:22,133 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 11:18:23,429 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:18:23,429 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:18:23,431 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:18:23,431 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:18:23,434 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:18:23,434 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:18:23,435 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 11:18:23,436 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:18:23,436 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:18:23,958 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.83s
+            with status 200
+2025-12-16 11:18:23,962 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:18:23,962 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:18:23,965 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:18:23,965 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:18:23,967 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:18:23,968 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:18:24,464 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.03s
+            with status 200
+2025-12-16 11:18:24,570 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:18:25,118 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:18:26,067 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/f5422afa-4ace-4c57-8ed7-0a5059133509/a0565c8c-dd48-4a10-a46f-096034b62d65.pdf?Expires=1765941504&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=JUSarpGZaDIRuZyAtv7cYhYmwvo%3D "HTTP/1.1 200 OK"
+2025-12-16 11:18:26,568 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/1374d1ee-921c-48d2-bde5-103745f3eca6/972866fb-eaa4-40f2-9db3-9b038b5bcd04.pdf?Expires=1765941504&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=EbMtAfq65zzn4Woslkz3LVGuV%2Fc%3D "HTTP/1.1 200 OK"
+2025-12-16 11:18:27,274 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/f5422afa-4ace-4c57-8ed7-0a5059133509 "HTTP/1.1 200 OK"
+2025-12-16 11:18:27,807 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/1374d1ee-921c-48d2-bde5-103745f3eca6 "HTTP/1.1 200 OK"
+2025-12-16 11:18:28,641 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:18:28,671 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:18:29,508 - services.issues_service - ERROR - Error initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf: 'list' object has no attribute 'get'
+2025-12-16 11:18:29,509 - routers.issues - ERROR - Error occurred while streaming issues: 'list' object has no attribute 'get'
+2025-12-16 11:18:29,533 - services.issues_service - ERROR - Error initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf: 'list' object has no attribute 'get'
+2025-12-16 11:18:29,534 - routers.issues - ERROR - Error occurred while streaming issues: 'list' object has no attribute 'get'
+2025-12-16 11:20:34,217 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:21:05,269 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:21:05,271 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:21:05,273 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 11:21:06,634 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:21:06,635 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:21:06,638 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:21:06,638 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:21:06,639 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:21:06,639 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:21:07,156 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.89s
+            with status 200
+2025-12-16 11:21:07,342 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:21:08,241 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/0be322a0-6829-4679-b097-087c5fd47efb/cbe5889a-b95b-4b46-80af-e877594db19b.pdf?Expires=1765941667&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=v4Z5nJ44aBLWmMFajw5bUN0NbRk%3D "HTTP/1.1 200 OK"
+2025-12-16 11:21:08,916 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/0be322a0-6829-4679-b097-087c5fd47efb "HTTP/1.1 200 OK"
+2025-12-16 11:21:10,013 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/0be322a0-6829-4679-b097-087c5fd47efb "HTTP/1.1 200 OK"
+2025-12-16 11:21:11,414 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:24:53,166 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:25:07,493 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:26:21,885 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:26:21,887 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:26:21,890 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 11:26:23,216 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:26:23,216 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:26:23,219 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:26:23,220 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:26:23,220 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:26:23,221 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:26:23,705 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.82s
+            with status 200
+2025-12-16 11:26:23,889 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:26:25,253 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/75548318-27da-4487-8495-c28c47eec4b3/3d4acf85-a401-4b5e-bdcd-2f1ccc9cf7aa.pdf?Expires=1765941983&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=7u4gvOghxej%2BVWYzvW8EhtX5ATU%3D "HTTP/1.1 200 OK"
+2025-12-16 11:26:25,947 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/75548318-27da-4487-8495-c28c47eec4b3 "HTTP/1.1 200 OK"
+2025-12-16 11:26:27,027 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/75548318-27da-4487-8495-c28c47eec4b3 "HTTP/1.1 200 OK"
+2025-12-16 11:26:28,118 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/75548318-27da-4487-8495-c28c47eec4b3 "HTTP/1.1 200 OK"
+2025-12-16 11:26:28,795 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:26:29,194 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\10华夏收入混合型证券投资基金2024年年度报告.json
+2025-12-16 11:26:29,195 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 0 for 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:26:29,195 - services.issues_service - ERROR - Error initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf: MinerU 解析结果中未提取到段落文本（可能是返回 JSON 结构变化或解析字段不匹配）。
+2025-12-16 11:26:29,195 - routers.issues - ERROR - Error occurred while streaming issues: MinerU 解析结果中未提取到段落文本（可能是返回 JSON 结构变化或解析字段不匹配）。
+2025-12-16 11:28:10,975 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:30:20,982 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:35:06,017 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:35:14,343 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:35:14,346 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:35:17,408 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:35:17,410 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:35:17,412 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 11:35:18,661 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:35:18,661 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:35:18,665 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:35:18,665 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:35:18,677 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:35:18,678 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:35:19,162 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.75s
+            with status 200
+2025-12-16 11:35:19,373 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:35:20,634 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/864705fa-11fc-4917-b825-2599e0263d9b/ffac4dc9-0c2e-4290-be2e-20bc9dd391bf.pdf?Expires=1765942519&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=RF0fuQusE9AmeSuWlrcERmGqfxo%3D "HTTP/1.1 200 OK"
+2025-12-16 11:35:21,418 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/864705fa-11fc-4917-b825-2599e0263d9b "HTTP/1.1 200 OK"
+2025-12-16 11:35:22,503 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/864705fa-11fc-4917-b825-2599e0263d9b "HTTP/1.1 200 OK"
+2025-12-16 11:35:23,611 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/864705fa-11fc-4917-b825-2599e0263d9b "HTTP/1.1 200 OK"
+2025-12-16 11:35:24,699 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:35:25,362 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\10华夏收入混合型证券投资基金2024年年度报告.json
+2025-12-16 11:35:25,365 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 549 for 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:35:25,372 - services.lc_pipeline - INFO - Chunk count: 18 (pagination=32)
+2025-12-16 11:35:25,520 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,521 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,603 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,604 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,636 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,637 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,706 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,707 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,741 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,743 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,779 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,780 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,808 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,810 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,836 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,838 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,875 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,876 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,907 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,908 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,937 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,938 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,969 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,970 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:25,998 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:25,999 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:26,031 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:26,032 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:26,124 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:26,126 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:26,154 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:26,155 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:26,184 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:26,186 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:35:26,214 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:35:26,215 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:26,734 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:36:32,646 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:36:33,916 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:36:33,916 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:36:33,918 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:36:33,918 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:36:33,919 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:36:33,919 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:36:34,399 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 1.75s
+            with status 200
+2025-12-16 11:36:34,581 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:36:35,505 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/a397b92c-224c-4f7d-8314-c7a0da09ef88/5b240718-c9ad-4d7f-bb84-8f3047e1ae37.pdf?Expires=1765942594&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=o9%2BLRLiKYgOlFj7LaA21pixTeOA%3D "HTTP/1.1 200 OK"
+2025-12-16 11:36:36,269 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a397b92c-224c-4f7d-8314-c7a0da09ef88 "HTTP/1.1 200 OK"
+2025-12-16 11:36:37,367 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a397b92c-224c-4f7d-8314-c7a0da09ef88 "HTTP/1.1 200 OK"
+2025-12-16 11:36:38,460 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a397b92c-224c-4f7d-8314-c7a0da09ef88 "HTTP/1.1 200 OK"
+2025-12-16 11:36:39,068 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:36:39,447 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\10华夏收入混合型证券投资基金2024年年度报告.json
+2025-12-16 11:36:39,449 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 549 for 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:36:39,453 - services.lc_pipeline - INFO - Chunk count: 18 (pagination=32)
+2025-12-16 11:36:39,566 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,567 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,600 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,601 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,636 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,637 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,666 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,667 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,692 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,693 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,721 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,722 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,753 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,754 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,789 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,790 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,814 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,815 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,844 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,845 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,872 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,873 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,904 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,906 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,940 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,941 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:39,966 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:39,967 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:40,041 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:40,042 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:40,069 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:40,070 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:40,095 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:40,096 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:36:40,120 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-16 11:36:40,121 - services.lc_pipeline - ERROR - LLM structured-output failed: Error code: 400 - {'error': {'message': 'This response_format type is unavailable now', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_request_error'}}
+2025-12-16 11:39:13,062 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:41:59,127 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:42:05,079 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:42:05,081 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:42:05,084 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/10华夏收入混合型证券投资基金2024年年度报告.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 11:42:05,096 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 11:42:06,683 - routers.issues - INFO - Received initiate review request for document 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:42:06,683 - database.issues_repository - INFO - Retrieving issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:42:06,686 - database.issues_repository - INFO - Retrieved 0 issues for document 10华夏收入混合型证券投资基金2024年年度报告.pdf.
+2025-12-16 11:42:06,687 - routers.issues - INFO - No issues found for document 10华夏收入混合型证券投资基金2024年年度报告.pdf. Initiating review...
+2025-12-16 11:42:06,688 - services.issues_service - INFO - Initiating review for document app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:42:06,688 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:42:07,197 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/10华夏收入混合型证券投资基金2024年年度报告.pdf/issues
+            completed in 2.12s
+            with status 200
+2025-12-16 11:42:07,378 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:42:08,339 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/5838ec50-3b4f-4741-8fea-f94bba36b56e/abf3302f-62dd-4a43-af33-3fe18786b3d2.pdf?Expires=1765942927&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=lWfAq%2Bc6qn9M9qQVtII66ThhIH0%3D "HTTP/1.1 200 OK"
+2025-12-16 11:42:09,030 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/5838ec50-3b4f-4741-8fea-f94bba36b56e "HTTP/1.1 200 OK"
+2025-12-16 11:42:10,400 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/5838ec50-3b4f-4741-8fea-f94bba36b56e "HTTP/1.1 200 OK"
+2025-12-16 11:42:11,192 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-11-17/535b3c1e-28a3-4349-a655-c89876ebc40e.zip "HTTP/1.1 200 OK"
+2025-12-16 11:42:11,562 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\10华夏收入混合型证券投资基金2024年年度报告.json
+2025-12-16 11:42:11,563 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 549 for 10华夏收入混合型证券投资基金2024年年度报告.pdf
+2025-12-16 11:42:11,586 - services.lc_pipeline - INFO - Chunk count: 18 (pagination=32)
+2025-12-16 11:42:11,721 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:42:26,568 - services.lc_pipeline - ERROR - LLM output parse failed: Invalid json output: ```json
+{
+  "issues": [
+    {
+      "type": "Grammar & Spelling",
+      "text": "$\S 7$  年度财务报表 16",
+      "explanation": "LaTeX数学模式符号使用不当。在普通文本中，不应使用$...$包裹内容，这会导致格式混乱。此处可能是想表示“§7 年度财务报表 16”，但错误地使用了LaTeX语法。",
+      "suggested_fix": "§7 年度财务报表 16",
+      "para_index": 17
+    },
+    {
+      "type": "Grammar & Spelling",
+      "text": "$\S 8$  投资组合报告 43",
+      "explanation": "LaTeX数学模式符号使用不当。在普通文本中，不应使用$...$包裹内容，这会导致格式混乱。此处可能是想表示“§8 投资组合报告 43”，但错误地使用了LaTeX语法。",
+      "suggested_fix": "§8 投资组合报告 43",
+      "para_index": 18
+    },
+    {
+      "type": "Grammar & Spelling",
+      "text": "$\S 9$  基金份额持有人信息 50",
+      "explanation": "LaTeX数学模式符号使用不当。在普通文本中，不应使用$...$包裹内容，这会导致格式混乱。此处可能是想表示“§9 基金份额持有人信息 50”，但错误地使用了LaTeX语法。",
+      "suggested_fix": "§9 基金份额持有人信息 50",
+      "para_index": 19
+    },
+    {
+      "type": "Grammar & Spelling",
+      "text": "$\S 10$  开放式基金份额变动 50",
+      "explanation": "LaTeX数学模式符号使用不当。在普通文本中，不应使用$...$包裹内容，这会导致格式混乱。此处可能是想表示“§10 开放式基金份额变动 50”，但错误地使用了LaTeX语法。",
+      "suggested_fix": "§10 开放式基金份额变动 50",
+      "para_index": 20
+    }
+  ]
+}
+```
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2025-12-16 11:42:26,631 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:42:40,131 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 11:42:40,150 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:42:40,200 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:43:01,866 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 11:43:01,888 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:43:01,937 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:43:11,800 - database.issues_repository - INFO - Storing 3 issues in the database.
+2025-12-16 11:43:11,830 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:43:11,880 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:43:20,140 - database.issues_repository - INFO - Storing 2 issues in the database.
+2025-12-16 11:43:20,150 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:43:20,201 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:43:35,173 - database.issues_repository - INFO - Storing 3 issues in the database.
+2025-12-16 11:43:35,183 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:43:35,238 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:43:53,148 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 11:43:53,161 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:43:53,208 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:44:01,110 - database.issues_repository - INFO - Storing 2 issues in the database.
+2025-12-16 11:44:01,118 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:44:01,162 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:44:15,767 - database.issues_repository - INFO - Storing 3 issues in the database.
+2025-12-16 11:44:15,780 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:44:15,829 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:44:36,647 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 11:44:36,667 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:44:36,714 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:44:45,945 - database.issues_repository - INFO - Storing 2 issues in the database.
+2025-12-16 11:44:45,952 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:44:45,998 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:45:28,459 - database.issues_repository - INFO - Storing 8 issues in the database.
+2025-12-16 11:45:28,488 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:45:28,539 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:45:41,332 - database.issues_repository - INFO - Storing 3 issues in the database.
+2025-12-16 11:45:41,342 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:45:41,385 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:45:50,143 - database.issues_repository - INFO - Storing 3 issues in the database.
+2025-12-16 11:45:50,154 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:45:50,204 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:46:00,005 - database.issues_repository - INFO - Storing 2 issues in the database.
+2025-12-16 11:46:00,013 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:46:00,056 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:46:05,078 - database.issues_repository - INFO - Storing 1 issues in the database.
+2025-12-16 11:46:05,082 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:46:05,123 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:46:26,527 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 11:46:26,549 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:46:26,591 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:46:33,150 - database.issues_repository - INFO - Storing 2 issues in the database.
+2025-12-16 11:46:33,158 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 11:49:41,936 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:52:39,769 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:53:09,298 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 11:56:31,278 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:56:31,280 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 11:56:35,939 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:56:35,944 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 11:56:36,027 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:56:36,031 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 11:56:36,043 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf
+            completed in 0.02s
+            with status 200
+2025-12-16 11:56:36,056 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 11:56:38,725 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 11:56:38,726 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 11:56:38,733 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 11:56:38,733 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书.pdf. Initiating review...
+2025-12-16 11:56:38,736 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书.pdf
+2025-12-16 11:56:38,737 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书.pdf
+2025-12-16 11:56:39,673 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 3.64s
+            with status 200
+2025-12-16 11:56:39,856 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 11:56:40,883 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/94f06677-0769-4ff8-9b55-de40023ec860/86ef49b9-a9e3-426f-a4d3-b4cf3f11f24d.pdf?Expires=1765943799&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=ZlCZOgJeytexGmG58Gt4imKrFqk%3D "HTTP/1.1 200 OK"
+2025-12-16 11:56:41,786 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/94f06677-0769-4ff8-9b55-de40023ec860 "HTTP/1.1 200 OK"
+2025-12-16 11:56:42,875 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/94f06677-0769-4ff8-9b55-de40023ec860 "HTTP/1.1 200 OK"
+2025-12-16 11:56:43,969 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/94f06677-0769-4ff8-9b55-de40023ec860 "HTTP/1.1 200 OK"
+2025-12-16 11:56:45,499 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 11:56:45,660 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书.json
+2025-12-16 11:56:45,661 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书.pdf
+2025-12-16 11:56:45,662 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 11:56:45,785 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 11:57:07,013 - services.issues_service - ERROR - Error initiating review for document app\data\documents\解除、终止劳动合同协议书.pdf: name 'page_sizes' is not defined
+2025-12-16 11:57:07,013 - routers.issues - ERROR - Error occurred while streaming issues: name 'page_sizes' is not defined
+2025-12-16 11:58:11,493 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:00:58,344 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:00:58,346 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:00:58,348 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 12:00:58,354 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 12:00:59,616 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 12:00:59,616 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 12:00:59,619 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 12:00:59,619 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书.pdf. Initiating review...
+2025-12-16 12:00:59,620 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书.pdf
+2025-12-16 12:00:59,620 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书.pdf
+2025-12-16 12:01:00,139 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 1.79s
+            with status 200
+2025-12-16 12:01:00,322 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 12:01:01,030 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/d0d6fe92-3581-476c-b567-dd8a41e9f0e8/78ad29d9-6580-4acb-ab2d-8208d36d8ff4.pdf?Expires=1765944059&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=pl0GDs3f%2FNoVemcsfy%2BnyVTV9ws%3D "HTTP/1.1 200 OK"
+2025-12-16 12:01:01,709 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/d0d6fe92-3581-476c-b567-dd8a41e9f0e8 "HTTP/1.1 200 OK"
+2025-12-16 12:01:02,800 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/d0d6fe92-3581-476c-b567-dd8a41e9f0e8 "HTTP/1.1 200 OK"
+2025-12-16 12:01:03,772 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 12:01:03,887 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书.json
+2025-12-16 12:01:03,888 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书.pdf
+2025-12-16 12:01:03,890 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 12:01:04,015 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 12:01:43,430 - database.issues_repository - INFO - Storing 14 issues in the database.
+2025-12-16 12:01:43,478 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 12:01:43,523 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 12:02:30,869 - database.issues_repository - INFO - Storing 17 issues in the database.
+2025-12-16 12:02:30,948 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 12:02:30,998 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 12:03:29,141 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:03:51,633 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:04:02,625 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:04:21,088 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:06:13,012 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:06:18,455 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:06:18,456 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:06:18,458 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 12:06:18,462 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 12:06:19,713 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 12:06:19,713 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 12:06:19,717 - database.issues_repository - INFO - Retrieved 31 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 12:06:19,718 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书.pdf. Streaming issues...
+2025-12-16 12:06:19,719 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 1.26s
+            with status 200
+2025-12-16 12:06:28,599 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:06:28,601 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 12:06:34,162 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:06:34,166 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 12:06:34,293 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 12:06:34,299 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 12:06:34,301 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 12:06:34,303 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 12:06:34,310 - database.issues_repository - INFO - Retrieved 31 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 12:06:34,312 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书.pdf. Streaming issues...
+2025-12-16 12:06:34,313 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 0.02s
+            with status 200
+2025-12-16 12:08:43,995 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:13:42,396 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:54:24,434 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 12:54:38,867 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:09:56,676 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:10:08,505 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:10:08,509 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:10:08,514 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 13:10:08,528 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:10:09,985 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 13:10:09,986 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 13:10:09,988 - database.issues_repository - INFO - Retrieved 31 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 13:10:09,989 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书.pdf. Streaming issues...
+2025-12-16 13:10:09,990 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 1.48s
+            with status 200
+2025-12-16 13:10:11,266 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:10:11,268 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 13:10:25,937 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:10:25,941 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 13:10:26,067 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:10:26,075 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:10:26,078 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 13:10:26,078 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 13:10:26,085 - database.issues_repository - INFO - Retrieved 31 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 13:10:26,087 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书.pdf. Streaming issues...
+2025-12-16 13:10:26,089 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 0.02s
+            with status 200
+2025-12-16 13:10:37,102 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:10:37,102 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 13:11:01,835 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:11:01,838 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 13:11:01,891 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:11:01,895 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:11:01,897 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书.pdf
+2025-12-16 13:11:01,898 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 13:11:01,901 - database.issues_repository - INFO - Retrieved 31 issues for document 解除、终止劳动合同协议书.pdf.
+2025-12-16 13:11:01,902 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书.pdf. Streaming issues...
+2025-12-16 13:11:01,903 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书.pdf/issues
+            completed in 0.01s
+            with status 200
+2025-12-16 13:11:04,078 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:11:04,079 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 13:11:12,074 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:11:12,077 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 13:11:12,171 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书1.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:11:12,173 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书1.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:11:12,180 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书1.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 13:11:12,191 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:11:12,193 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书1.pdf
+2025-12-16 13:11:12,194 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书1.pdf.
+2025-12-16 13:11:12,202 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书1.pdf.
+2025-12-16 13:11:12,203 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书1.pdf. Initiating review...
+2025-12-16 13:11:12,205 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书1.pdf
+2025-12-16 13:11:12,206 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书1.pdf
+2025-12-16 13:11:12,885 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书1.pdf/issues
+            completed in 0.71s
+            with status 200
+2025-12-16 13:11:13,095 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 13:11:13,948 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/9dc01d65-2920-4495-b6ae-d4847d75c573/35b99894-3387-45a6-b295-cd2eb76bebb7.pdf?Expires=1765948272&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=8lHBL0vSdG4aU%2BIANXTSW%2FkvQRE%3D "HTTP/1.1 200 OK"
+2025-12-16 13:11:14,721 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/9dc01d65-2920-4495-b6ae-d4847d75c573 "HTTP/1.1 200 OK"
+2025-12-16 13:11:15,809 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/9dc01d65-2920-4495-b6ae-d4847d75c573 "HTTP/1.1 200 OK"
+2025-12-16 13:11:16,434 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 13:11:16,476 - services.mineru_client - INFO - Saved MinerU zip to app\data\mineru\解除_终止劳动合同协议书1.zip
+2025-12-16 13:11:16,484 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书1.json
+2025-12-16 13:11:16,485 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书1.pdf
+2025-12-16 13:11:16,503 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 13:11:16,649 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:12:01,445 - database.issues_repository - INFO - Storing 15 issues in the database.
+2025-12-16 13:12:01,497 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:12:01,577 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:13:02,557 - database.issues_repository - INFO - Storing 20 issues in the database.
+2025-12-16 13:13:02,633 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:13:02,675 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:13:20,423 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 13:13:20,445 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:13:20,502 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:13:54,021 - database.issues_repository - INFO - Storing 12 issues in the database.
+2025-12-16 13:13:54,058 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:13:54,097 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:14:30,436 - database.issues_repository - INFO - Storing 12 issues in the database.
+2025-12-16 13:14:30,480 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:14:30,770 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:14:45,833 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 13:14:45,859 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:14:45,910 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:15:09,412 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 13:15:09,435 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:15:09,518 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:15:28,213 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 13:15:28,246 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:18:18,537 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:18:23,789 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书1.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:23,791 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书1.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:23,793 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书1.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 13:18:23,798 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:18:25,114 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书1.pdf
+2025-12-16 13:18:25,114 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书1.pdf.
+2025-12-16 13:18:25,117 - database.issues_repository - INFO - Retrieved 81 issues for document 解除、终止劳动合同协议书1.pdf.
+2025-12-16 13:18:25,120 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书1.pdf. Streaming issues...
+2025-12-16 13:18:25,121 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书1.pdf/issues
+            completed in 1.33s
+            with status 200
+2025-12-16 13:18:28,077 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:28,078 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 13:18:29,127 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:29,128 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 13:18:42,972 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:42,979 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.01s
+            with status 200
+2025-12-16 13:18:43,077 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:43,079 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:18:43,080 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 13:18:43,084 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:18:43,086 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:18:43,086 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:18:43,089 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:18:43,090 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书2.pdf. Initiating review...
+2025-12-16 13:18:43,090 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书2.pdf
+2025-12-16 13:18:43,091 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书2.pdf
+2025-12-16 13:18:43,884 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.81s
+            with status 200
+2025-12-16 13:18:44,053 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 13:18:44,961 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/a9b0148c-a5bb-4845-bf5e-e7aa620d883b/82dd0623-cbfc-44b7-899c-a2ce1b08cc08.pdf?Expires=1765948723&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=B5TJSgdEtquTE43o44u4Zn4g4b4%3D "HTTP/1.1 200 OK"
+2025-12-16 13:18:45,781 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a9b0148c-a5bb-4845-bf5e-e7aa620d883b "HTTP/1.1 200 OK"
+2025-12-16 13:18:46,871 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a9b0148c-a5bb-4845-bf5e-e7aa620d883b "HTTP/1.1 200 OK"
+2025-12-16 13:18:47,967 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a9b0148c-a5bb-4845-bf5e-e7aa620d883b "HTTP/1.1 200 OK"
+2025-12-16 13:18:48,765 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 13:18:48,849 - services.mineru_client - INFO - Saved MinerU zip to app\data\mineru\解除_终止劳动合同协议书2.zip
+2025-12-16 13:18:48,862 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书2.json
+2025-12-16 13:18:48,863 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:18:48,876 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 13:18:49,034 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:19:13,312 - database.issues_repository - INFO - Storing 8 issues in the database.
+2025-12-16 13:19:13,337 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:19:13,383 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:20:18,121 - database.issues_repository - INFO - Storing 19 issues in the database.
+2025-12-16 13:20:18,230 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:20:18,273 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:20:35,706 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 13:20:35,722 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:20:35,782 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:20:48,321 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 13:20:48,341 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:20:48,394 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:21:27,017 - database.issues_repository - INFO - Storing 12 issues in the database.
+2025-12-16 13:21:27,069 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:21:27,116 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:21:46,087 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 13:21:46,114 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:21:46,163 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:22:21,648 - database.issues_repository - INFO - Storing 10 issues in the database.
+2025-12-16 13:22:21,686 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:22:21,731 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:22:38,348 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 13:22:38,373 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:24:57,346 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:24:57,349 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:24:57,351 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 13:24:57,355 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:24:57,356 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:24:57,357 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:24:57,364 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:24:57,367 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:24:57,368 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.02s
+            with status 200
+2025-12-16 13:25:16,039 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:25:16,042 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:25:16,042 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:25:16,043 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:25:16,045 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:25:16,046 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:25:16,047 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.01s
+            with status 200
+2025-12-16 13:25:33,412 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:25:33,415 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:25:33,417 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 13:25:33,421 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:25:33,426 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:25:33,427 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:25:33,433 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:25:33,435 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:25:33,436 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.02s
+            with status 200
+2025-12-16 13:26:06,158 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:26:06,160 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:26:06,161 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:26:06,162 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:26:06,164 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:26:06,166 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:26:06,167 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.01s
+            with status 200
+2025-12-16 13:34:54,672 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:34:54,673 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:34:54,675 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 13:34:54,678 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:34:54,679 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:34:54,679 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:34:54,683 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:34:54,684 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:34:54,685 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.01s
+            with status 200
+2025-12-16 13:35:56,989 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:35:56,992 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:35:56,993 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:35:56,993 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:35:56,998 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:35:56,999 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:35:57,000 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 0.01s
+            with status 200
+2025-12-16 13:44:21,766 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:46:15,585 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:46:32,691 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:48:31,289 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:54:01,127 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 13:54:05,043 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:54:05,046 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:54:05,049 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书2.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 13:54:05,062 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:54:06,438 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书2.pdf
+2025-12-16 13:54:06,438 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:54:06,441 - database.issues_repository - INFO - Retrieved 69 issues for document 解除、终止劳动合同协议书2.pdf.
+2025-12-16 13:54:06,444 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书2.pdf. Streaming issues...
+2025-12-16 13:54:06,445 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书2.pdf/issues
+            completed in 1.40s
+            with status 200
+2025-12-16 13:54:10,253 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:54:10,255 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 13:54:22,699 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:54:22,703 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 13:54:22,780 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书3.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:54:22,783 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书3.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 13:54:22,786 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书3.pdf
+            completed in 0.01s
+            with status 200
+2025-12-16 13:54:22,792 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 13:54:22,794 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书3.pdf
+2025-12-16 13:54:22,794 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书3.pdf.
+2025-12-16 13:54:22,800 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书3.pdf.
+2025-12-16 13:54:22,801 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书3.pdf. Initiating review...
+2025-12-16 13:54:22,803 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书3.pdf
+2025-12-16 13:54:22,805 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书3.pdf
+2025-12-16 13:54:23,473 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书3.pdf/issues
+            completed in 0.69s
+            with status 200
+2025-12-16 13:54:23,658 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 13:54:24,457 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/188d1a30-025b-4625-8e2d-7b19549eaf11/544aca25-4c02-47dd-95c9-c706b9617750.pdf?Expires=1765950863&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=gd%2B1eeQ%2F4cdnCsTwHOluJcakwyU%3D "HTTP/1.1 200 OK"
+2025-12-16 13:54:25,243 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/188d1a30-025b-4625-8e2d-7b19549eaf11 "HTTP/1.1 200 OK"
+2025-12-16 13:54:26,330 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/188d1a30-025b-4625-8e2d-7b19549eaf11 "HTTP/1.1 200 OK"
+2025-12-16 13:54:26,903 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 13:54:26,993 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书3.json
+2025-12-16 13:54:26,993 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书3.pdf
+2025-12-16 13:54:27,015 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 13:54:27,147 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:55:04,940 - database.issues_repository - INFO - Storing 12 issues in the database.
+2025-12-16 13:55:04,978 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:55:05,032 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:56:13,552 - database.issues_repository - INFO - Storing 21 issues in the database.
+2025-12-16 13:56:13,737 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:56:13,779 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:56:39,452 - database.issues_repository - INFO - Storing 10 issues in the database.
+2025-12-16 13:56:39,483 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:56:39,542 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:56:59,467 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 13:56:59,491 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:56:59,617 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:57:37,687 - database.issues_repository - INFO - Storing 11 issues in the database.
+2025-12-16 13:57:37,731 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:57:37,777 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:57:57,807 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 13:57:57,831 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:57:57,880 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:58:17,592 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 13:58:17,612 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:58:17,665 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 13:58:32,020 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 13:58:32,035 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 13:59:37,485 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:00:07,135 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:00:11,425 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书3.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:00:11,426 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书3.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:00:11,429 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书3.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 14:00:11,434 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:00:12,762 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书3.pdf
+2025-12-16 14:00:12,762 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书3.pdf.
+2025-12-16 14:00:12,764 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:00:12,766 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 14:00:12,769 - database.issues_repository - INFO - Retrieved 75 issues for document 解除、终止劳动合同协议书3.pdf.
+2025-12-16 14:00:12,771 - routers.issues - INFO - Found stored issues for document 解除、终止劳动合同协议书3.pdf. Streaming issues...
+2025-12-16 14:00:12,771 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书3.pdf/issues
+            completed in 1.35s
+            with status 200
+2025-12-16 14:00:20,981 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:00:20,984 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 14:00:21,072 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书4.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:00:21,075 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书4.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:00:21,077 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书4.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 14:00:21,082 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:00:21,084 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书4.pdf
+2025-12-16 14:00:21,084 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书4.pdf.
+2025-12-16 14:00:21,089 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书4.pdf.
+2025-12-16 14:00:21,089 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书4.pdf. Initiating review...
+2025-12-16 14:00:21,091 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书4.pdf
+2025-12-16 14:00:21,092 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书4.pdf
+2025-12-16 14:00:21,828 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书4.pdf/issues
+            completed in 0.75s
+            with status 200
+2025-12-16 14:00:22,004 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 14:00:23,899 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/a1c34fc7-3332-4204-8ebe-b03de13aa17b/f70073da-15f0-4353-a194-64d4d2416b95.pdf?Expires=1765951221&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=Vs6LvR6U1wEq6cpvGD0tCQlArrM%3D "HTTP/1.1 200 OK"
+2025-12-16 14:00:24,696 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a1c34fc7-3332-4204-8ebe-b03de13aa17b "HTTP/1.1 200 OK"
+2025-12-16 14:00:25,782 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/a1c34fc7-3332-4204-8ebe-b03de13aa17b "HTTP/1.1 200 OK"
+2025-12-16 14:00:26,437 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 14:00:26,528 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书4.json
+2025-12-16 14:00:26,530 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书4.pdf
+2025-12-16 14:00:26,537 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 14:00:26,666 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:01:14,819 - database.issues_repository - INFO - Storing 15 issues in the database.
+2025-12-16 14:01:14,865 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:01:14,917 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:02:14,167 - middleware.logging - INFO - Received PATCH for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书4.pdf/issues/7062abaf-eaf6-4e1b-a214-b1fd60b514bb/accept from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:02:14,170 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:02:14,171 - routers.issues - INFO - Request received to accept issue 7062abaf-eaf6-4e1b-a214-b1fd60b514bb on document 解除、终止劳动合同协议书4.pdf.
+2025-12-16 14:02:14,173 - database.issues_repository - INFO - Updating issue 7062abaf-eaf6-4e1b-a214-b1fd60b514bb
+2025-12-16 14:02:14,176 - services.issues_service - ERROR - Failed to accept issue 7062abaf-eaf6-4e1b-a214-b1fd60b514bb: Error binding parameter 13: type 'dict' is not supported
+2025-12-16 14:02:14,176 - middleware.logging - ERROR - Exception during PATCH
+                Url http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书4.pdf/issues/7062abaf-eaf6-4e1b-a214-b1fd60b514bb/accept after 0.01s: Error binding parameter 13: type 'dict' is not supported
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dependant=dependant, values=values, is_coroutine=is_coroutine
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\routers\issues.py", line 131, in accept_issue
+    updated_issue = await issues_service.accept_issue(issue_id, user, modified_fields)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\services\issues_service.py", line 53, in accept_issue
+    return await self.issues_repository.update_issue(issue_id, update_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\database\issues_repository.py", line 42, in update_issue
+    await self.db_client.store_item("issues", existing)
+  File "E:\ai-document-review\app\api\database\db_client.py", line 47, in store_item
+    await db.execute(
+    ...<2 lines>...
+    )
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 193, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 132, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 115, in run
+    result = function()
+sqlite3.ProgrammingError: Error binding parameter 13: type 'dict' is not supported
+2025-12-16 14:02:14,253 - main - ERROR - Unexpected error occurred: Error binding parameter 13: type 'dict' is not supported
+  + Exception Group Traceback (most recent call last):
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+  |     yield
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 190, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |                ~~~~~~~~~~~~~~~~~~~~~~~^^
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  |         "unhandled errors in a TaskGroup", self._exceptions
+  |     ) from None
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    |     await self.simple_response(scope, receive, send, request_headers=headers)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    |     await self.app(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    |     with collapse_excgroups():
+    |          ~~~~~~~~~~~~~~~~~~^^
+    |   File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 162, in __exit__
+    |     self.gen.throw(value)
+    |     ~~~~~~~~~~~~~~^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 93, in collapse_excgroups
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    |     raise app_exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    |     await route.handle(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    |     await self.app(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    |     response = await func(request)
+    |                ^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 278, in app
+    |     raw_response = await run_endpoint_function(
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         dependant=dependant, values=values, is_coroutine=is_coroutine
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    |     return await dependant.call(**values)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\routers\issues.py", line 131, in accept_issue
+    |     updated_issue = await issues_service.accept_issue(issue_id, user, modified_fields)
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\services\issues_service.py", line 53, in accept_issue
+    |     return await self.issues_repository.update_issue(issue_id, update_fields)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\database\issues_repository.py", line 42, in update_issue
+    |     await self.db_client.store_item("issues", existing)
+    |   File "E:\ai-document-review\app\api\database\db_client.py", line 47, in store_item
+    |     await db.execute(
+    |     ...<2 lines>...
+    |     )
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 193, in execute
+    |     cursor = await self._execute(self._conn.execute, sql, parameters)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 132, in _execute
+    |     return await future
+    |            ^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 115, in run
+    |     result = function()
+    | sqlite3.ProgrammingError: Error binding parameter 13: type 'dict' is not supported
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    with collapse_excgroups():
+         ~~~~~~~~~~~~~~~~~~^^
+  File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dependant=dependant, values=values, is_coroutine=is_coroutine
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\routers\issues.py", line 131, in accept_issue
+    updated_issue = await issues_service.accept_issue(issue_id, user, modified_fields)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\services\issues_service.py", line 53, in accept_issue
+    return await self.issues_repository.update_issue(issue_id, update_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\database\issues_repository.py", line 42, in update_issue
+    await self.db_client.store_item("issues", existing)
+  File "E:\ai-document-review\app\api\database\db_client.py", line 47, in store_item
+    await db.execute(
+    ...<2 lines>...
+    )
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 193, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 132, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\aiosqlite\core.py", line 115, in run
+    result = function()
+sqlite3.ProgrammingError: Error binding parameter 13: type 'dict' is not supported
+2025-12-16 14:02:20,995 - database.issues_repository - INFO - Storing 14 issues in the database.
+2025-12-16 14:02:21,043 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:02:21,086 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:02:43,617 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 14:02:43,637 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:02:43,689 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:03:17,931 - database.issues_repository - INFO - Storing 11 issues in the database.
+2025-12-16 14:03:17,964 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:03:18,002 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:03:55,645 - database.issues_repository - INFO - Storing 11 issues in the database.
+2025-12-16 14:03:55,684 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:03:55,735 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:04:18,151 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 14:04:18,173 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:04:18,225 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:04:59,178 - database.issues_repository - INFO - Storing 9 issues in the database.
+2025-12-16 14:04:59,209 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:04:59,259 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:05:18,204 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 14:05:18,216 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:05:19,895 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:13:27,547 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:14:00,609 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:15:48,559 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:15:52,725 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书4.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:15:52,727 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书4.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:15:52,730 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书4.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 14:15:52,733 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:15:54,188 - middleware.logging - ERROR - Exception during GET
+                Url http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书4.pdf/issues after 1.46s: Function must have a docstring if description not provided.
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 269, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 600, in solve_dependencies
+    solved = await call(**sub_values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\dependencies.py", line 12, in get_issues_service
+    return IssuesService(repo, pipeline)
+  File "E:\ai-document-review\app\api\services\issues_service.py", line 18, in __init__
+    self.hitl = HitlIssuesAgent(model=self.pipeline.llm, issues_repository=self.issues_repository)
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\services\hitl_agent.py", line 34, in __init__
+    self._agent = create_agent(
+                  ~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<15 lines>...
+        checkpointer=InMemorySaver(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain\agents\factory.py", line 775, in create_agent
+    ToolNode(
+    ~~~~~~~~^
+        tools=available_tools,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        wrap_tool_call=wrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        awrap_tool_call=awrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 761, in __init__
+    tool_ = create_tool(cast("type[BaseTool]", tool))
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 355, in tool
+    return _create_tool_factory(name_or_callable.__name__)(name_or_callable)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 298, in _tool_factory
+    return StructuredTool.from_function(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        func,
+        ^^^^^
+    ...<9 lines>...
+        extras=extras,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\structured.py", line 228, in from_function
+    raise ValueError(msg)
+ValueError: Function must have a docstring if description not provided.
+2025-12-16 14:15:54,199 - main - ERROR - Unexpected error occurred: Function must have a docstring if description not provided.
+  + Exception Group Traceback (most recent call last):
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+  |     yield
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 190, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |                ~~~~~~~~~~~~~~~~~~~~~~~^^
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  |         "unhandled errors in a TaskGroup", self._exceptions
+  |     ) from None
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    |     await self.app(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    |     with collapse_excgroups():
+    |          ~~~~~~~~~~~~~~~~~~^^
+    |   File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 162, in __exit__
+    |     self.gen.throw(value)
+    |     ~~~~~~~~~~~~~~^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 93, in collapse_excgroups
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    |     raise app_exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    |     await route.handle(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    |     await self.app(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    |     response = await func(request)
+    |                ^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 269, in app
+    |     solved_result = await solve_dependencies(
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     ...<5 lines>...
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 600, in solve_dependencies
+    |     solved = await call(**sub_values)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\dependencies.py", line 12, in get_issues_service
+    |     return IssuesService(repo, pipeline)
+    |   File "E:\ai-document-review\app\api\services\issues_service.py", line 18, in __init__
+    |     self.hitl = HitlIssuesAgent(model=self.pipeline.llm, issues_repository=self.issues_repository)
+    |                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\services\hitl_agent.py", line 34, in __init__
+    |     self._agent = create_agent(
+    |                   ~~~~~~~~~~~~^
+    |         model=model,
+    |         ^^^^^^^^^^^^
+    |     ...<15 lines>...
+    |         checkpointer=InMemorySaver(),
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain\agents\factory.py", line 775, in create_agent
+    |     ToolNode(
+    |     ~~~~~~~~^
+    |         tools=available_tools,
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+    |         wrap_tool_call=wrap_tool_call_wrapper,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         awrap_tool_call=awrap_tool_call_wrapper,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 761, in __init__
+    |     tool_ = create_tool(cast("type[BaseTool]", tool))
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 355, in tool
+    |     return _create_tool_factory(name_or_callable.__name__)(name_or_callable)
+    |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 298, in _tool_factory
+    |     return StructuredTool.from_function(
+    |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+    |         func,
+    |         ^^^^^
+    |     ...<9 lines>...
+    |         extras=extras,
+    |         ^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\structured.py", line 228, in from_function
+    |     raise ValueError(msg)
+    | ValueError: Function must have a docstring if description not provided.
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    with collapse_excgroups():
+         ~~~~~~~~~~~~~~~~~~^^
+  File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 269, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 600, in solve_dependencies
+    solved = await call(**sub_values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\dependencies.py", line 12, in get_issues_service
+    return IssuesService(repo, pipeline)
+  File "E:\ai-document-review\app\api\services\issues_service.py", line 18, in __init__
+    self.hitl = HitlIssuesAgent(model=self.pipeline.llm, issues_repository=self.issues_repository)
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\services\hitl_agent.py", line 34, in __init__
+    self._agent = create_agent(
+                  ~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<15 lines>...
+        checkpointer=InMemorySaver(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain\agents\factory.py", line 775, in create_agent
+    ToolNode(
+    ~~~~~~~~^
+        tools=available_tools,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        wrap_tool_call=wrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        awrap_tool_call=awrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 761, in __init__
+    tool_ = create_tool(cast("type[BaseTool]", tool))
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 355, in tool
+    return _create_tool_factory(name_or_callable.__name__)(name_or_callable)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 298, in _tool_factory
+    return StructuredTool.from_function(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        func,
+        ^^^^^
+    ...<9 lines>...
+        extras=extras,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\structured.py", line 228, in from_function
+    raise ValueError(msg)
+ValueError: Function must have a docstring if description not provided.
+2025-12-16 14:15:59,153 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:15:59,155 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 14:16:10,676 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:16:10,679 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 14:16:10,727 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书5.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:16:10,729 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书5.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:16:10,731 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书5.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 14:16:10,739 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:16:10,744 - middleware.logging - ERROR - Exception during GET
+                Url http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书5.pdf/issues after 0.02s: Function must have a docstring if description not provided.
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 269, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 600, in solve_dependencies
+    solved = await call(**sub_values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\dependencies.py", line 12, in get_issues_service
+    return IssuesService(repo, pipeline)
+  File "E:\ai-document-review\app\api\services\issues_service.py", line 18, in __init__
+    self.hitl = HitlIssuesAgent(model=self.pipeline.llm, issues_repository=self.issues_repository)
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\services\hitl_agent.py", line 34, in __init__
+    self._agent = create_agent(
+                  ~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<15 lines>...
+        checkpointer=InMemorySaver(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain\agents\factory.py", line 775, in create_agent
+    ToolNode(
+    ~~~~~~~~^
+        tools=available_tools,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        wrap_tool_call=wrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        awrap_tool_call=awrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 761, in __init__
+    tool_ = create_tool(cast("type[BaseTool]", tool))
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 355, in tool
+    return _create_tool_factory(name_or_callable.__name__)(name_or_callable)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 298, in _tool_factory
+    return StructuredTool.from_function(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        func,
+        ^^^^^
+    ...<9 lines>...
+        extras=extras,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\structured.py", line 228, in from_function
+    raise ValueError(msg)
+ValueError: Function must have a docstring if description not provided.
+2025-12-16 14:16:10,751 - main - ERROR - Unexpected error occurred: Function must have a docstring if description not provided.
+  + Exception Group Traceback (most recent call last):
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 87, in collapse_excgroups
+  |     yield
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 190, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |                ~~~~~~~~~~~~~~~~~~~~~~~^^
+  |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  |         "unhandled errors in a TaskGroup", self._exceptions
+  |     ) from None
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    |     await self.app(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    |     with collapse_excgroups():
+    |          ~~~~~~~~~~~~~~~~~~^^
+    |   File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 162, in __exit__
+    |     self.gen.throw(value)
+    |     ~~~~~~~~~~~~~~^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 93, in collapse_excgroups
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    |     raise app_exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    |     await route.handle(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    |     await self.app(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    |     raise exc
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    |     response = await func(request)
+    |                ^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 269, in app
+    |     solved_result = await solve_dependencies(
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     ...<5 lines>...
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 600, in solve_dependencies
+    |     solved = await call(**sub_values)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\dependencies.py", line 12, in get_issues_service
+    |     return IssuesService(repo, pipeline)
+    |   File "E:\ai-document-review\app\api\services\issues_service.py", line 18, in __init__
+    |     self.hitl = HitlIssuesAgent(model=self.pipeline.llm, issues_repository=self.issues_repository)
+    |                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\services\hitl_agent.py", line 34, in __init__
+    |     self._agent = create_agent(
+    |                   ~~~~~~~~~~~~^
+    |         model=model,
+    |         ^^^^^^^^^^^^
+    |     ...<15 lines>...
+    |         checkpointer=InMemorySaver(),
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain\agents\factory.py", line 775, in create_agent
+    |     ToolNode(
+    |     ~~~~~~~~^
+    |         tools=available_tools,
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+    |         wrap_tool_call=wrap_tool_call_wrapper,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         awrap_tool_call=awrap_tool_call_wrapper,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 761, in __init__
+    |     tool_ = create_tool(cast("type[BaseTool]", tool))
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 355, in tool
+    |     return _create_tool_factory(name_or_callable.__name__)(name_or_callable)
+    |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 298, in _tool_factory
+    |     return StructuredTool.from_function(
+    |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+    |         func,
+    |         ^^^^^
+    |     ...<9 lines>...
+    |         extras=extras,
+    |         ^^^^^^^^^^^^^^
+    |     )
+    |     ^
+    |   File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\structured.py", line 228, in from_function
+    |     raise ValueError(msg)
+    | ValueError: Function must have a docstring if description not provided.
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 189, in __call__
+    with collapse_excgroups():
+         ~~~~~~~~~~~~~~~~~~^^
+  File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\middleware\logging.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\routing.py", line 269, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 600, in solve_dependencies
+    solved = await call(**sub_values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\dependencies.py", line 12, in get_issues_service
+    return IssuesService(repo, pipeline)
+  File "E:\ai-document-review\app\api\services\issues_service.py", line 18, in __init__
+    self.hitl = HitlIssuesAgent(model=self.pipeline.llm, issues_repository=self.issues_repository)
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\services\hitl_agent.py", line 34, in __init__
+    self._agent = create_agent(
+                  ~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<15 lines>...
+        checkpointer=InMemorySaver(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain\agents\factory.py", line 775, in create_agent
+    ToolNode(
+    ~~~~~~~~^
+        tools=available_tools,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        wrap_tool_call=wrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        awrap_tool_call=awrap_tool_call_wrapper,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langgraph\prebuilt\tool_node.py", line 761, in __init__
+    tool_ = create_tool(cast("type[BaseTool]", tool))
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 355, in tool
+    return _create_tool_factory(name_or_callable.__name__)(name_or_callable)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\convert.py", line 298, in _tool_factory
+    return StructuredTool.from_function(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        func,
+        ^^^^^
+    ...<9 lines>...
+        extras=extras,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ai-document-review\app\api\venv\Lib\site-packages\langchain_core\tools\structured.py", line 228, in from_function
+    raise ValueError(msg)
+ValueError: Function must have a docstring if description not provided.
+2025-12-16 14:16:44,740 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:17:23,211 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:17:26,672 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书5.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:17:26,674 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书5.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:17:26,676 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书5.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 14:17:26,680 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:17:28,043 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书5.pdf
+2025-12-16 14:17:28,043 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书5.pdf.
+2025-12-16 14:17:28,048 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书5.pdf.
+2025-12-16 14:17:28,048 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书5.pdf. Initiating review...
+2025-12-16 14:17:28,049 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书5.pdf
+2025-12-16 14:17:28,050 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书5.pdf
+2025-12-16 14:17:28,588 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书5.pdf/issues
+            completed in 1.91s
+            with status 200
+2025-12-16 14:17:28,590 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:17:28,591 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files
+            completed in 0.00s
+            with status 200
+2025-12-16 14:17:28,785 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 14:17:29,559 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/019a3207-1607-476f-b07a-fd86205f800f/920bfbb0-3129-44e3-9128-1d7cbf97b1a6.pdf?Expires=1765952248&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=X2jhOyiWj0Is9kROeYpr%2F%2FdyG9I%3D "HTTP/1.1 200 OK"
+2025-12-16 14:17:30,233 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/019a3207-1607-476f-b07a-fd86205f800f "HTTP/1.1 200 OK"
+2025-12-16 14:17:31,326 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/019a3207-1607-476f-b07a-fd86205f800f "HTTP/1.1 200 OK"
+2025-12-16 14:17:31,900 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 14:17:31,986 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书5.json
+2025-12-16 14:17:31,987 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书5.pdf
+2025-12-16 14:17:32,005 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 14:17:32,167 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:17:36,099 - middleware.logging - INFO - Received POST for
+            http://127.0.0.1:5611/api/v1/files/upload from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:17:36,103 - middleware.logging - INFO - POST http://127.0.0.1:5611/api/v1/files/upload
+            completed in 0.00s
+            with status 200
+2025-12-16 14:17:36,191 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书6.pdf from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:17:36,196 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/files/解除、终止劳动合同协议书6.pdf
+            completed in 0.00s
+            with status 200
+2025-12-16 14:17:36,201 - middleware.logging - INFO - Received GET for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书6.pdf/issues from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:17:36,208 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:17:36,226 - routers.issues - INFO - Received initiate review request for document 解除、终止劳动合同协议书6.pdf
+2025-12-16 14:17:36,226 - database.issues_repository - INFO - Retrieving issues for document 解除、终止劳动合同协议书6.pdf.
+2025-12-16 14:17:36,232 - database.issues_repository - INFO - Retrieved 0 issues for document 解除、终止劳动合同协议书6.pdf.
+2025-12-16 14:17:36,232 - routers.issues - INFO - No issues found for document 解除、终止劳动合同协议书6.pdf. Initiating review...
+2025-12-16 14:17:36,234 - services.issues_service - INFO - Initiating review for document app\data\documents\解除、终止劳动合同协议书6.pdf
+2025-12-16 14:17:36,235 - services.mineru_client - INFO - Calling MinerU (v4) for file: app\data\documents\解除、终止劳动合同协议书6.pdf
+2025-12-16 14:17:36,972 - middleware.logging - INFO - GET http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书6.pdf/issues
+            completed in 0.77s
+            with status 200
+2025-12-16 14:17:37,148 - httpx - INFO - HTTP Request: POST https://mineru.net/api/v4/file-urls/batch "HTTP/1.1 200 OK"
+2025-12-16 14:17:38,134 - httpx - INFO - HTTP Request: PUT https://mineru.oss-cn-shanghai.aliyuncs.com/api-upload/extract/2025-12-16/1017db51-9d40-4f1e-b658-cfd95c4af038/21aafcb2-5b27-4c39-94db-080340054cf8.pdf?Expires=1765952256&OSSAccessKeyId=LTAI5t9nGwatk85zetzojXbn&Signature=43iqGV90ym72syt%2Flpvd4omsZMY%3D "HTTP/1.1 200 OK"
+2025-12-16 14:17:38,905 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/1017db51-9d40-4f1e-b658-cfd95c4af038 "HTTP/1.1 200 OK"
+2025-12-16 14:17:39,998 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/1017db51-9d40-4f1e-b658-cfd95c4af038 "HTTP/1.1 200 OK"
+2025-12-16 14:17:41,088 - httpx - INFO - HTTP Request: GET https://mineru.net/api/v4/extract-results/batch/1017db51-9d40-4f1e-b658-cfd95c4af038 "HTTP/1.1 200 OK"
+2025-12-16 14:17:41,693 - httpx - INFO - HTTP Request: GET https://cdn-mineru.openxlab.org.cn/pdf/2025-12-04/d6767dc4-2258-4a2c-b763-db5813c584af.zip "HTTP/1.1 200 OK"
+2025-12-16 14:17:41,757 - services.mineru_client - INFO - Saved MinerU parsed JSON to app\data\mineru\解除_终止劳动合同协议书6.json
+2025-12-16 14:17:41,758 - services.lc_pipeline - INFO - MinerU paragraphs extracted: 230 for 解除、终止劳动合同协议书6.pdf
+2025-12-16 14:17:41,761 - services.lc_pipeline - INFO - Chunk count: 8 (pagination=32)
+2025-12-16 14:17:41,853 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:18:21,164 - database.issues_repository - INFO - Storing 15 issues in the database.
+2025-12-16 14:18:21,220 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:18:21,263 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:18:30,001 - database.issues_repository - INFO - Storing 15 issues in the database.
+2025-12-16 14:18:30,050 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:18:30,095 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:19:27,776 - database.issues_repository - INFO - Storing 21 issues in the database.
+2025-12-16 14:19:27,845 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:19:27,888 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:19:42,700 - database.issues_repository - INFO - Storing 20 issues in the database.
+2025-12-16 14:19:42,764 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:19:42,811 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:08,315 - database.issues_repository - INFO - Storing 9 issues in the database.
+2025-12-16 14:20:08,346 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:20:08,418 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:11,734 - database.issues_repository - INFO - Storing 9 issues in the database.
+2025-12-16 14:20:11,766 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:20:11,815 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:21,900 - middleware.logging - INFO - Received PATCH for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书6.pdf/issues/8ae54674-ceb8-46e2-a455-82b32b3766f9/accept from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:20:21,903 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:20:21,915 - routers.issues - INFO - Request received to accept issue 8ae54674-ceb8-46e2-a455-82b32b3766f9 on document 解除、终止劳动合同协议书6.pdf.
+2025-12-16 14:20:22,009 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:27,627 - database.issues_repository - INFO - Updating issue 8ae54674-ceb8-46e2-a455-82b32b3766f9
+2025-12-16 14:20:27,633 - database.issues_repository - INFO - Issue 8ae54674-ceb8-46e2-a455-82b32b3766f9 updated.
+2025-12-16 14:20:27,679 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:32,724 - routers.issues - INFO - Issue 8ae54674-ceb8-46e2-a455-82b32b3766f9 updated successfully.
+2025-12-16 14:20:32,725 - middleware.logging - INFO - PATCH http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书6.pdf/issues/8ae54674-ceb8-46e2-a455-82b32b3766f9/accept
+            completed in 10.83s
+            with status 200
+2025-12-16 14:20:33,027 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 14:20:33,045 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:20:33,091 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:40,689 - middleware.logging - INFO - Received PATCH for
+            http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书6.pdf/issues/df9860b9-2150-4c46-84c0-a08462724179/dismiss from 127.0.0.1 using Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-16 14:20:40,692 - services.lc_pipeline - WARNING - init_chat_model(deepseek) unavailable, falling back to ChatOpenAI: Unable to import langchain_deepseek. Please install with `pip install -U langchain-deepseek`
+2025-12-16 14:20:40,709 - routers.issues - INFO - Request received to dismiss issue df9860b9-2150-4c46-84c0-a08462724179 on document 解除、终止劳动合同协议书6.pdf.
+2025-12-16 14:20:40,809 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:46,211 - database.issues_repository - INFO - Updating issue df9860b9-2150-4c46-84c0-a08462724179
+2025-12-16 14:20:46,216 - database.issues_repository - INFO - Issue df9860b9-2150-4c46-84c0-a08462724179 updated.
+2025-12-16 14:20:46,263 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:50,400 - database.issues_repository - INFO - Storing 8 issues in the database.
+2025-12-16 14:20:50,426 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:20:50,470 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:20:51,724 - routers.issues - INFO - Issue df9860b9-2150-4c46-84c0-a08462724179 updated successfully.
+2025-12-16 14:20:51,724 - middleware.logging - INFO - PATCH http://127.0.0.1:5611/api/v1/review/解除、终止劳动合同协议书6.pdf/issues/df9860b9-2150-4c46-84c0-a08462724179/dismiss
+            completed in 11.04s
+            with status 200
+2025-12-16 14:21:12,164 - database.issues_repository - INFO - Storing 11 issues in the database.
+2025-12-16 14:21:12,208 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:21:12,252 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:21:35,123 - database.issues_repository - INFO - Storing 13 issues in the database.
+2025-12-16 14:21:35,168 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:21:35,270 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:21:36,870 - database.issues_repository - INFO - Storing 6 issues in the database.
+2025-12-16 14:21:36,890 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:21:36,939 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:21:51,125 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 14:21:51,142 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:21:51,189 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:21:56,859 - database.issues_repository - INFO - Storing 5 issues in the database.
+2025-12-16 14:21:56,877 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:21:56,919 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:22:12,915 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 14:22:12,929 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:22:32,028 - database.issues_repository - INFO - Storing 10 issues in the database.
+2025-12-16 14:22:32,066 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:22:32,110 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-16 14:22:50,289 - database.issues_repository - INFO - Storing 4 issues in the database.
+2025-12-16 14:22:50,305 - database.issues_repository - INFO - Issues stored successfully.
+2025-12-16 14:25:01,359 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:34:22,801 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:34:49,181 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:35:05,428 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
+2025-12-16 14:36:05,754 - main - WARNING - Static directory 'www' not found. Set SERVE_STATIC=False or build UI into app/api/www.
